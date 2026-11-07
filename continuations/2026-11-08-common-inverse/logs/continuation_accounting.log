@@ -1,0 +1,5 @@
+PASS: 57 exact arithmetic/source-binding checks
+Pole exponent: 313/512; folded paid cutoff: 31/800; scalar target: 803/800
+Prior heat endpoint: 990228592638164973824531588477/9903520314283042199192993792000
+Scope: accounting only; large-label estimate unproved; historical certificates not rerun
+Receipt: /tmp/raymond-build-replay-xuj0_twm/continuation_accounting_receipt.json

@@ -1,0 +1,48 @@
+{
+  "schema": "RAYMOND_COMMON_INVERSE_PROOF_STATUS_V1",
+  "goal": "Lambda < 0.1",
+  "goal_proved": false,
+  "new_zero_free_half_plane_proved": false,
+  "complete_continuous_scalar_bound_improved": false,
+  "established_relative_to_retained_inputs": [
+    "theta2(p)=Np/(Np+2) from the exact weighted row-exclusion density",
+    "rational common inverse, independent of h,H,Phi and spectral height, supported on O(sqrt(Z))",
+    "all-ideal annular reconstruction, including nonsquarefree columns",
+    "full physical pole exponent 313/512, with elementary 43/64 fallback",
+    "shifted harmonic rows and identified rational-cell continuous-source consumer retained",
+    "complete folded surviving-label sector Ne<=Z^(31/800) paid at 803/800",
+    "component-level contour independence in 1<Re(s)<5/4",
+    "optional common exact aggregate cancellation using physical row weights",
+    "nonvanishing direct deletion coefficient and sharp actual coefficient-norm diagnostic",
+    "precise one-sided large-label implication to H_K(339/400)"
+  ],
+  "retained_inputs": [
+    "uniform weighted harmonic HM(1/8), supplied by the retained Dedekind/Hecke 7/8 input",
+    "original physical observation, common fixed profiles and positive normalizer",
+    "exact DDDS source identities, continuation, residues and natural-hole source mean",
+    "fixed-field prime ideal theorem",
+    "October22 heat converter with full physical/global premises"
+  ],
+  "remaining_estimate": {
+    "object": "C_>(Z) in report Section9 with m_Z from the rational theta2 construction",
+    "one_sided_target": "Re C_>(Z) >= -C_epsilon Z^(803/800+epsilon), or the reverse upper bound",
+    "quantifier": "For every epsilon>0, for all sufficiently large real Z",
+    "surviving_label_range": "Ne>Z^(31/800); all beta_m(ed) products retained",
+    "proved": false
+  },
+  "retained_full_scalar_exponent": "33/32",
+  "required_scalar_exponent": "803/800",
+  "missing_scalar_exponent": "11/400",
+  "conditional_heat_boundary": "339/400",
+  "conditional_heat_upper_endpoint": "0.099987535868",
+  "source_invariants": [
+    "good ideal monoid, with distinct prime ideals of equal norm retained",
+    "full-ideal reconstruction before Gauss restrictions",
+    "original source hole rh; exact deletion leaves source hole h",
+    "all inverse products, including those beyond the physical annulus",
+    "fixed common row/Mellin profiles and one coefficient vector",
+    "sigma=1+delta(epsilon) fixed before Z grows; no maximizing hole inserted into an analytic integral"
+  ],
+  "finite_checks_are_not_analytic_proofs": true,
+  "historical_interval_or_formal_certificates_rerun": false
+}

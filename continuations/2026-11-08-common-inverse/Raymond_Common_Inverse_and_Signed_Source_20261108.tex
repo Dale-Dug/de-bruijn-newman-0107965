@@ -1,0 +1,1083 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[a4paper,margin=22mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,longtable,array,enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{fancyhdr,needspace}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,urlcolor=MidnightBlue,citecolor=MidnightBlue]{hyperref}
+\definecolor{ink}{HTML}{183247}
+\definecolor{teal}{HTML}{17666A}
+\definecolor{light}{HTML}{F0F5F6}
+\hypersetup{pdftitle={A Common Short Inverse and the Remaining Signed Source},pdfauthor={Prepared for Dale James Raymond with AI assistance},pdfsubject={Post 108 mathematical continuation towards Lambda below 0.1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{POST 108 \quad COMMON INVERSE}}
+\fancyhead[R]{\small 8 November 2026}
+\fancyfoot[L]{\small\textcolor{ink}{Goal: $\Lambda<0.1$}}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=1.3em,itemsep=3pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=3pt,topsep=4pt}
+\allowdisplaybreaks[1]
+\newcommand{\eps}{\varepsilon}
+\newcommand{\NN}{\mathrm N}
+\newcommand{\sfq}{\mathrm{sf}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\HK}[1]{\mathsf H_K(#1)}
+\newcommand{\Hz}[1]{\mathsf H_\zeta(#1)}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newtcolorbox{findingbox}{colback=light,colframe=teal,boxrule=0.5pt,arc=1mm,left=3mm,right=3mm,top=2mm,bottom=2mm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Scope}
+\numberwithin{equation}{section}
+\begin{document}
+{\color{teal}\large MATHEMATICAL CONTINUATION \(\boldsymbol{\cdot}\) PROOFS AND REPLAY}
+\vspace{5mm}
+
+{\color{ink}\LARGE\bfseries A common short inverse}\\[3mm]
+{\Large and the remaining signed source}
+\vspace{3mm}
+
+\textbf{Prepared for Dale James Raymond.}\\
+8 November 2026, Australia/Melbourne. Prepared with AI assistance.
+
+This continues the signed physical scalar route identified in the corpus and Dropbox audit. The aim is the sufficient arithmetic boundary \(339/400\), matched to the retained conditional heat converter for \(\Lambda<0.1\).
+
+\begin{findingbox}
+\textbf{New result under the retained inputs.}
+There is one rational inverse \(m_Z\), independent of the physical row \(h\), row scale \(H\), row profile \(\Phi\) and spectral height, with support \(O(\sqrt Z)\). It reconstructs every annular ideal exactly, including nonsquarefree ideals. Its complete physical pole satisfies
+\[
+\boxed{P_{m_Z}\ll_\eps Z^{313/512+\eps}
+       \qquad(H=Z^{31/32}).}
+\]
+The construction comes from the exact averaged weight
+\(\vartheta_2(p)=\NN p/(\NN p+2)\). Its original shifted harmonic estimates remain valid.
+
+\textbf{New complete scalar component.}
+After exact numerator deletion, the entire sector with surviving label
+\(\NN e\le Z^{31/800}\) satisfies the required
+\(O_\eps(Z^{803/800+\eps})\) bound.
+
+\textbf{Open estimate.}
+The same one-sided bound for the remaining coherent large-label integral is unproved. The retained complete scalar bound is still \(Z^{33/32+\eps}\); its missing exponent is \(11/400\). This continuation does not prove a new zero-free half-plane or a new bound for \(\Lambda\).
+\end{findingbox}
+
+The report gives the construction, uniform hole estimates, contour justification, complete paid sector, and exact remaining integral. The accompanying bundle contains independent proof reviews, standard-library checkers and exact receipts. No Planat-provided mathematical input is used. Historical analytic inputs are retained explicitly; finite checks do not prove them.
+
+\vspace{3mm}
+\textbf{Why this advance matters.}
+The earlier exact pole-cancelling construction depended on the physical row.
+It could not simply be inserted into a source mean requiring one common coefficient vector.
+The new construction removes that mismatch, proves the required harmonic interface,
+and keeps the complete pole below the physical approximation error.
+The remaining mathematical task is the signed correlation in the large-label source.
+
+\textbf{Verification.}
+Both inverse variants pass exact reconstruction on 319 annular ideals,
+including 43 nonsquarefree ideals.
+An independent checker verifies 57 exponent, sign and source-text accounting statements.
+The analytic claims and the still-open large-label estimate are distinguished throughout.
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\section{Inputs, conventions and the target}
+
+All ideals below are good ideals of \(K=\mathbb Q(\sqrt{-3})\), prime to the ramified prime above three, unless a full Dedekind zeta function is explicitly written. Prime ideals of equal norm remain distinct. Primary representatives and Gauss conventions are those of the retained November 3 source \cite{attack}. Put
+\[
+\vartheta_j(a)=\prod_{p\mid a}\frac{\NN p}{\NN p+j},
+\qquad
+M_Q^{(j)}(Y)=
+\sum_{\substack{\NN n\le Y\\(n,Q)=1}}
+\frac{\mu_K(n)\vartheta_j(n)}{\NN n}.
+\]
+The retained principal Dedekind/Hecke input is used through the exact interface
+\begin{equation}
+|M_Q^{(1)}(Y)|\ll_\eps
+(\NN Q)^\eps Y^{-\eta+\eps},\qquad
+\eta=\frac18,\quad Y\ge1.
+\tag{HM}\label{eq:HM}
+\end{equation}
+This is uniform in arbitrary finite holes. The corpus supplies it from its retained \(\HK{7/8}\) input and sharp-cutoff transfer. This report does not rebuild that input or its formalisation. Ordinary-zeta nonvanishing alone is not substituted for the Dedekind/Hecke premise.
+
+The other retained interfaces are the original physical observation, exact annular inverse and completed source identities, DDDS deletion/continuation/residue identities, and the natural-hole source mean derived in the supplied source chain \cite{attack,ddds,df}. The fixed-field prime ideal theorem and elementary ideal counting are used for the reservoir and finite norm sums. New results are relative to these inputs.
+
+Fix real, nonnegative smooth profiles \(u,\Phi\), supported in positive compact annuli. The column profile is chosen as in \cite{attack} so that
+\[
+\widehat u(s)\ne0\quad(\Rea s>0),\qquad V(x)=x^{1/6}u(x).
+\]
+The row profile is not identically zero. Write
+\[
+H=Z^{31/32},\qquad
+D_H^2=\sum_h\mu_K(h)^2\Phi(\NN h/H)(\NN h)^{-1/3}
+\asymp H^{2/3}.
+\]
+All estimates are for sufficiently large \emph{real} \(Z\), with constants allowed to depend on fixed profiles and on \(\eps\). Polynomial hole losses are absorbed only after allocating the input epsilon. Independence of the inverse from a profile is distinct from uniform constants over a class of profiles. Such uniformity additionally requires fixed supports, bounded relevant seminorms, and a nondegenerate positive normalisation.
+
+The original physical scalar obeys
+\begin{align}
+L_{H,Z}
+&=a_H H^{1/3}Z^{-1/6}S_u(Z)+O_\eps(Z^{1+\eps}),\notag\\
+S_u(Z)&=\sum_q\mu_K(q)\vartheta_1(q)u(\NN q/Z),
+\qquad 0<c\le a_H\le C. \label{eq:physical}
+\end{align}
+At the fixed geometry the multiplier is \(a_HZ^{5/32}\).
+The sufficient boundary and scalar exponent are
+\begin{equation}
+\beta=\frac{339}{400},\qquad
+\gamma=\beta+\frac5{32}=\frac{803}{800},
+\qquad
+\frac{33}{32}-\gamma=\frac{11}{400}.
+\label{eq:target}
+\end{equation}
+The retained October 22 heat comparison gives
+\begin{equation}
+\Hz{339/400}+\mathsf P_{\rm heat}
+\quad\Longrightarrow\quad
+\Lambda\le0.099987535868<0.1.
+\label{eq:heat}
+\end{equation}
+Here \(\mathsf P_{\rm heat}\) denotes that comparison's full physical and global premises. The report rechecks the exact endpoint assembly, not every old interval enclosure or analytic premise. It does not combine the October 22 converter with a different later heat table.
+
+\section{The complete scalar and the all-ideal inverse}
+
+Let the column annulus be \(a_0Z\le\NN q\le a_1Z\).
+If a finite coefficient vector \(m\) agrees with \(\mu_K\) through \(S\), then the convolution identity on \emph{all} ideals is
+\begin{equation}
+\mu_K=2m-m*m*1+(\mu_K-m)*(\mu_K-m)*1.
+\label{eq:inverse}
+\end{equation}
+If \(S^2>a_1Z\), the last convolution vanishes on the annulus: both nonzero factors have norm strictly greater than \(S\). If \(\supp m\) lies below \(a_0Z\), so does the term \(2m\). Consequently
+\[
+\mu_K(q)=-(m*m*1)(q)
+\quad(a_0Z\le\NN q\le a_1Z).
+\]
+There is no squarefree restriction in this assertion. The squarefree and coprime restrictions in the subsequent scalar are imposed by the original Gauss factors and character zeros.
+
+For a common squarefree-supported \(m\), set \(\beta_m=m*m\). The exact retained completion is
+\begin{equation}
+L_{H,Z}=-P_m-C_m, \label{eq:PC}
+\end{equation}
+where
+\begin{align}
+P_m&=\frac{C_1\widehat V(5/6)Z^{5/6}}{D_H}
+ \sum_{h\ {\sfq}}\frac{\vartheta_1(h)\Phi(\NN h/H)}
+ {(\NN h)^{1/3}}T_h^{(1)}[m], \label{eq:P}\\
+T_h^{(j)}[m]
+&=\sum_{\substack{(a,b)=1\\(ab,h)=1}}
+\frac{m(a)m(b)\vartheta_j(ab)}{\NN a\,\NN b},
+\label{eq:T}
+\end{align}
+and, for \(1<\sigma<5/4\),
+\begin{align}
+C_m={}&\frac1{2\pi iD_H}\int_{(\sigma)}
+\widehat V(s-1/2)Z^{s-1/2}
+\sum_{h\ {\sfq}}\frac{\Phi(\NN h/H)}{(\NN h)^{1/6}}
+\notag\\[-2pt]
+&\hspace{13mm}\times
+\sum_{\substack{r\ {\sfq}\\(r,h)=1}}
+\beta_m(r)(\NN r)^{1/2-s}G(rh)\psi_{rh}(rh,s)\,ds.
+\label{eq:C}
+\end{align}
+The source hole is exactly \(rh\). Replacing it by \(r\) would change the completed scalar. The factor \(|G(rh)|=1\) on the retained squarefree coprime ideals can be used for norm estimates, but its phase is retained in identities and signed estimates.
+
+The coprime polar form has a signed Gram expansion:
+\begin{equation}
+T_h^{(j)}[m]=
+\sum_{\substack{\delta\ {\sfq}\\(\delta,h)=1}}
+\frac{\mu_K(\delta)\vartheta_j(\delta)^2}{(\NN\delta)^2}
+\left(
+\sum_{(n,\delta h)=1}\frac{m(\delta n)\vartheta_j(n)}{\NN n}
+\right)^2.
+\label{eq:gram}
+\end{equation}
+It follows by inserting the divisor identity for \((a,b)=1\).
+The sign \(\mu_K(\delta)\) remains. No positivity of this form is assumed.
+
+\section{The row average creates the weight \texorpdfstring{\(\vartheta_2\)}{theta2}}
+
+For any hole \(Q\), define
+\[
+W_Q(H)=
+\sum_{\substack{h\ {\sfq}\\(h,Q)=1}}
+\vartheta_1(h)\Phi(\NN h/H)(\NN h)^{-1/3},
+\quad
+\varrho(Q)=\prod_{p\mid Q}\frac{\NN p+1}{\NN p+2}.
+\]
+Put \(I_\Phi=\int_0^\infty\Phi(t)t^{-1/3}\,dt>0\).
+
+\begin{lemma}[Uniform weighted row count]\label{lem:row}
+There is a fixed \(c_K>0\) such that
+\begin{equation}
+W_Q(H)=c_K I_\Phi H^{2/3}\varrho(Q)
+ +O_{\Phi,\eps}\!\left(H^{1/6+\eps}(\NN Q)^\eps\right).
+\label{eq:elementaryrow}
+\end{equation}
+Under \eqref{eq:HM}, the stronger estimate is
+\begin{equation}
+W_Q(H)=c_K I_\Phi H^{2/3}\varrho(Q)
+ +O_{\Phi,\eps}\!\left(H^{5/48+\eps}(\NN Q)^\eps\right).
+\label{eq:strongrow}
+\end{equation}
+These are absolute uniform errors. They do not assert a uniformly small relative error for every growing hole.
+\end{lemma}
+
+\begin{proof}
+The unweighted-by-profile Dirichlet series is
+\[
+F_Q(s)=\prod_{\substack{p\ {\rm good}\\p\nmid Q}}
+(1+\vartheta_1(p)(\NN p)^{-s}).
+\]
+First write \(F_Q(s)=\zeta_K(s)A_Q(s)\), where
+\[
+A_Q(s)=(1-3^{-s})
+\prod_{p\ {\rm good}}
+\left(1+(\vartheta_1(p)-1)(\NN p)^{-s}
+       -\vartheta_1(p)(\NN p)^{-2s}\right)
+\prod_{p\mid Q}(1+\vartheta_1(p)(\NN p)^{-s})^{-1}.
+\]
+For each fixed \(\sigma_0>1/2\), the infinite product has absolutely summable Dirichlet coefficients at \(\sigma_0\).
+The absolute coefficient norm of the finite hole inverses is at most
+\begin{equation}
+\prod_{p\mid Q}
+(1-\vartheta_1(p)(\NN p)^{-\sigma_0})^{-1}
+\ll_{\sigma_0,\eps}(\NN Q)^\eps.
+\label{eq:holes}
+\end{equation}
+Indeed, beyond a fixed large-prime threshold the logarithm of each factor is at most \(\eps\log\NN p\); the finitely many smaller primes give a fixed constant.
+
+Elementary lattice counting, here over \emph{all} ideals including the
+ramified prime, gives
+\(\#\{a:\NN a\le X\}=r_KX+O_K(\sqrt X)\), with
+\(r_K=\pi/(3\sqrt3)\).
+Convolution with the coefficients of \(A_Q\), including the truncated main-term tail, yields
+\[
+\sum_{\substack{\NN h\le X\\(h,Q)=1}}
+\mu_K(h)^2\vartheta_1(h)
+=c_K\varrho(Q)X
+ +O_\eps(X^{1/2+\eps}(\NN Q)^\eps).
+\]
+Here \(c_K=r_KA_1(1)>0\).
+Partial summation against \(x^{-1/3}\Phi(x/H)\) proves
+\eqref{eq:elementaryrow}.
+
+For the stronger estimate use
+\begin{align}
+F_Q(s)&=\frac{\zeta_K(s)}{\zeta_K(2s)}\,\mathcal G_Q(s),\label{eq:factor}\\
+\mathcal G_Q(s)&=
+\frac1{1+3^{-s}}
+\prod_{p\ {\rm good}}
+\frac{1+\vartheta_1(p)(\NN p)^{-s}}{1+(\NN p)^{-s}}
+\prod_{p\mid Q}(1+\vartheta_1(p)(\NN p)^{-s})^{-1}.
+\notag
+\end{align}
+The absolute coefficient mass beyond one of a non-hole local correction on \(\Rea s=\sigma>0\) is
+\[
+\frac{(\NN p)^{-\sigma}}
+ {(\NN p+1)(1-(\NN p)^{-\sigma})}
+=O_\sigma((\NN p)^{-1-\sigma}).
+\]
+It is summable over prime ideals. Equation \eqref{eq:holes} holds for every fixed \(\sigma>0\), so \(\mathcal G_Q\) is analytic there and bounded by \(O_{\sigma,\eps}((\NN Q)^\eps)\), uniformly in imaginary height. No derivatives of a hole-dependent product are needed.
+
+The weighted harmonic seed transfers to the unweighted harmonic sum
+\[
+M_\mu(X)=\sum_{\NN n\le X}\frac{\mu_K(n)}{\NN n}
+\ll_\eps X^{\kappa-1+\eps},\qquad \kappa=\frac78,
+\]
+over all ideals. The Euler quotient has prime coefficients
+\(O((\NN p)^{-1})\), hence an absolutely convergent coefficient norm at \(1-\eta\); the omitted ramified prime is restored by a finite factor.
+Abel summation gives
+\begin{equation}
+\frac1{\zeta_K(w)}
+=(w-1)\int_1^\infty M_\mu(x)x^{-w}\,dx
+\quad(\Rea w>\kappa).
+\label{eq:reciprocal}
+\end{equation}
+The input loss is chosen smaller than \(\Rea w-\kappa\).
+Thus \(1/\zeta_K(w)\ll_\delta1+|\Im w|\) on the fixed vertical strips with \(\Rea w\ge\kappa+\delta\). The symbol \(M_\mu\) here denotes the harmonic sum, not the ordinary Mertens summatory function.
+
+Now use
+\[
+W_Q(H)=\frac1{2\pi i}\int
+\widehat\Phi(s-1/3)H^{s-1/3}F_Q(s)\,ds.
+\]
+Move the line from \(\Rea s>1\) to
+\(\Rea s=\kappa/2+\delta\). The only crossed pole is \(s=1\).
+The pole of \(\zeta_K(2s)\) at \(s=1/2\) gives a \emph{zero} of the reciprocal, not a new residue. The finite-hole denominators have zeros in the negative half-plane; the denominators \(1+(\NN p)^{-s}\) have zeros on \(\Rea s=0\).
+Polynomial vertical growth of \(\zeta_K\), \eqref{eq:reciprocal}, and rapid Mellin decay of the fixed smooth profile justify the shift and vanishing horizontal pieces. The error is
+\[
+O_{\Phi,\delta,\eps}
+\!\left(H^{\kappa/2-1/3+\delta}(\NN Q)^\eps\right).
+\]
+Since \(\kappa/2-1/3=5/48\), allocating \(\delta\) proves
+\eqref{eq:strongrow}. The residue and its hole factor are unchanged.
+\end{proof}
+
+The local relation underlying the construction is exact:
+\begin{equation}
+\boxed{\vartheta_1(p)\varrho(p)
+=\frac{\NN p}{\NN p+1}\frac{\NN p+1}{\NN p+2}
+=\vartheta_2(p).}
+\label{eq:newweight}
+\end{equation}
+For any common finite \(m\), interchange the finite sums in the aggregate pole. The condition \((h,ab)=1\) supplies \(W_{ab}(H)\), so
+\begin{equation}
+\sum_h\frac{\vartheta_1(h)\Phi(\NN h/H)}{(\NN h)^{1/3}}
+T_h^{(1)}[m]
+=c_K I_\Phi H^{2/3}T_1^{(2)}[m]+\mathcal R_m.
+\label{eq:averagedform}
+\end{equation}
+The factor \(\varrho(ab)\) is used once. It is the weighted row-exclusion density.
+
+\section{An explicit rational inverse independent of the rows}
+
+\subsection{The harmonic seed for the new weight}
+
+The ratio of the good-prime Möbius Euler products has local factor
+\[
+\frac{1-\vartheta_2(p)(\NN p)^{-s}}
+     {1-\vartheta_1(p)(\NN p)^{-s}}
+=1+\sum_{j\ge1}g(p^j)(\NN p)^{-js},
+\]
+where
+\[
+g(p^j)=\vartheta_1(p)^{j-1}
+(\vartheta_1(p)-\vartheta_2(p)),\qquad
+\vartheta_1(p)-\vartheta_2(p)
+=\frac{\NN p}{(\NN p+1)(\NN p+2)}.
+\]
+For \(\eta<1\),
+\(\sum_d|g(d)|/(\NN d)^{1-\eta}<\infty\).
+Deleting hole primes decreases this majorant. Exact convolution with the original harmonic sum gives
+\begin{equation}
+M_Q^{(2)}(Y)
+=\sum_{\substack{\NN d\le Y\\(d,Q)=1}}
+\frac{g(d)}{\NN d}M_Q^{(1)}(Y/\NN d)
+\ll_\eps(\NN Q)^\eps Y^{-\eta+\eps}.
+\label{eq:theta2HM}
+\end{equation}
+No stronger arithmetic half-plane has been assumed.
+
+\subsection{Two correction directions}
+
+Choose fixed \(C_0>0\) with \(C_0^2>a_1\), and set
+\[
+S=C_0\sqrt Z,\qquad m_0=\mu_K\mathbf1_{\NN n\le S}.
+\]
+Fix \(\ell=(2)\), a good prime ideal of norm \(q=4\).
+Choose a fixed \(k>1\) and the reservoir
+\[
+\mathcal P=\{p\ {\rm good\ prime}:kS<\NN p\le2kS\}.
+\]
+For large \(S\) it excludes \(\ell\).
+The fixed-field prime ideal theorem gives
+\[
+L_2=\sum_{p\in\mathcal P}\frac1{\NN p+2}\asymp(\log S)^{-1},
+\quad
+K_2=L_2^2-\sum_{p\in\mathcal P}\frac1{(\NN p+2)^2}
+\sim L_2^2>0.
+\]
+Use the same two corrections at every row:
+\begin{equation}
+m_{c,d}=m_0+c\mathbf1_{\mathcal P}
+             +d\mathbf1_{\ell\mathcal P}.
+\label{eq:mc}
+\end{equation}
+The two added families are squarefree, disjoint, and above the base cutoff. Put
+\[
+A_2=M_1^{(2)}(S),\quad B_2=M_\ell^{(2)}(S),
+\quad Q_2=T_1^{(2)}[m_0],\quad
+\rho_2=\frac{\vartheta_2(\ell)}{\NN\ell}=\frac16.
+\]
+Exact expansion gives
+\begin{equation}
+T_1^{(2)}[m_{c,d}]
+=Q_2+2cL_2A_2+2d\rho_2L_2B_2+c^2K_2+2cd\rho_2K_2.
+\label{eq:quadratic}
+\end{equation}
+There is no \(d^2\) term: two indices \(\ell p,\ell p'\) share \(\ell\) and are not coprime. The mixed term is over \(p\ne p'\), explaining \(K_2\). A reservoir prime is larger than \(S\), so cannot divide any base index.
+
+Choose \(R_2\) as the least power of two not smaller than
+\(\sqrt{|Q_2|}\), with \(R_2=0\) if \(Q_2=0\).
+This is rational and satisfies
+\(\sqrt{|Q_2|}\le R_2<2\sqrt{|Q_2|}\) when nonzero.
+Let \(E_2=|A_2|+|B_2|+R_2\).
+If \(E_2=0\), use \(c=d=0\); otherwise set
+\begin{equation}
+\boxed{
+c=\frac{2L_2E_2}{K_2},\qquad
+d=-\frac{Q_2+2cL_2A_2+c^2K_2}
+ {2\rho_2(L_2B_2+cK_2)}.}
+\label{eq:cd}
+\end{equation}
+The denominator cannot vanish:
+\[
+L_2B_2+cK_2=L_2(B_2+2E_2)\ge L_2E_2>0.
+\]
+Substitution proves \(T_1^{(2)}[m_{c,d}]=0\) exactly.
+All quantities in \eqref{eq:cd} are finite rational arithmetic data.
+
+By \eqref{eq:theta2HM}, \(A_2,B_2\ll_\eps S^{-\eta+\eps}\).
+The signed expansion \eqref{eq:gram} gives
+\[
+|Q_2|\ll_\eps S^{-2\eta+\eps}
+\sum_{\NN\delta\le S}(\NN\delta)^{-2+2\eta+\eps}
+\ll_\eps S^{-2\eta+\eps},
+\]
+since \(\eta<1/2\). Therefore \(E_2\ll_\eps S^{-\eta+\eps}\).
+In \eqref{eq:cd}, \(c\ll E_2/L_2\), the numerator of \(d\) is
+\(O(E_2^2)\), and the denominator is bounded below by a positive constant times \(L_2E_2\). Hence
+\begin{equation}
+|c|+|d|\ll_\eps S^{-\eta+\eps}\log S=o(1).
+\label{eq:smallcd}
+\end{equation}
+The final limit follows by fixing a sufficiently small loss, not by treating arbitrary \(\eps\) as zero.
+
+\begin{theorem}[Common rational short inverse]\label{thm:inverse}
+For every sufficiently large real \(Z\), \eqref{eq:cd} defines a squarefree-supported rational coefficient vector \(m_Z\) such that
+\[
+m_Z(n)=\mu_K(n)\ (\NN n\le S),\qquad
+|m_Z(n)|\le1,\qquad
+\NN(\supp m_Z)\le2kqS=O(\sqrt Z).
+\]
+It is independent of \(h,H,\Phi\) and spectral height. It satisfies
+\(T_1^{(2)}[m_Z]=0\) and the all-ideal annular reconstruction
+\(\mu_K=-m_Z*m_Z*1\).
+\end{theorem}
+
+\begin{proof}
+The construction and estimates above prove every assertion except the last. Its support is below \(a_0Z\) for all sufficiently large \(Z\), and \(S^2>a_1Z\). Apply \eqref{eq:inverse}. The vector may jump when cutoffs or the dyadic rational choice change. Smooth dependence on \(Z\) is not asserted or required for this pointwise all-scale result.
+\end{proof}
+
+\subsection{The full residual pole}
+
+Let \(R_0=2kqS\) bound the inverse support. By Lemma \ref{lem:row}, the error in \eqref{eq:averagedform} is bounded by
+\[
+|\mathcal R_m|
+\ll_\delta H^{5/48+\delta}
+\sum_{\NN a,\NN b\le R_0}
+\frac{|m(a)m(b)|\vartheta_1(ab)}{\NN a\,\NN b}
+(\NN ab)^\delta
+\ll_\delta H^{5/48+\delta}R_0^{2\delta}\log^2(2R_0).
+\]
+Dropping coprimality at this stage increases a nonnegative upper bound.
+The averaged main form vanishes exactly. Using \(D_H\asymp H^{1/3}\) in \eqref{eq:P}, and allocating losses, gives
+\begin{corollary}[Complete pole bound]\label{cor:pole}
+The inverse of Theorem \ref{thm:inverse} satisfies
+\begin{equation}
+\boxed{
+|P_{m_Z}|\ll_\eps Z^{5/6}H^{-11/48}(HZ)^\eps
+\ll_\eps Z^{313/512+\eps}
+\quad(H=Z^{31/32}).}
+\label{eq:polefinal}
+\end{equation}
+\end{corollary}
+The exact arithmetic is
+\[
+\frac78\frac12-\frac13=\frac5{48},\qquad
+\frac5{48}-\frac13=-\frac{11}{48},\qquad
+\frac56-\frac{11}{48}\frac{31}{32}=\frac{313}{512}.
+\]
+The elementary row estimate \eqref{eq:elementaryrow} alone gives the separate fallback
+\[
+|P_{m_Z}|\ll_\eps Z^{5/6}H^{-1/6}(HZ)^\eps
+=O_\eps(Z^{43/64+\eps}).
+\]
+The construction still uses the harmonic seed in either version.
+The stronger contour bound uses that same seed a second time; it introduces no stronger arithmetic premise. Both estimates control the \emph{complete} physical pole. Separate rational-cell poles are not cancelled by this theorem.
+
+\section{The original harmonic and source interfaces survive}
+
+The new coefficients are not multiplicative. Their eligibility must be proved through the actual shifted rows used by the source argument. For a forced factor \(r\) and a hole \(Q\) with norm polynomially bounded in \(Z\), define
+\[
+\mathcal W^{(1)}_{r;Q}[m]
+=\sum_{(n,rQ)=1}\frac{m(rn)\vartheta_1(n)}{\NN n}.
+\]
+For the base inverse this is zero if \(r\) is nonsquarefree or \(\NN r>S\), and otherwise equals
+\(\mu_K(r)M_{rQ}^{(1)}(S/\NN r)\).
+It is therefore \(O_\eps(Z^\eps S^{-\eta}(\NN r)^\eta)\).
+
+Put
+\[
+L_Q^{(1)}=\sum_{\substack{p\in\mathcal P\\p\nmid Q}}\frac1{\NN p+1},
+\qquad \rho_1=\frac{\vartheta_1(\ell)}{\NN\ell}=\frac15.
+\]
+The perturbation has the following exact rows, including holes meeting the forced factor:
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Forced factor \(r\) & \(\mathcal W^{(1)}_{r;Q}[m-m_0]\)\\
+\midrule
+\(1\) & \(cL_Q^{(1)}+d\rho_1\mathbf1_{\ell\nmid Q}L_Q^{(1)}\)\\
+\(\ell\) & \(dL_Q^{(1)}\)\\
+\(p\in\mathcal P\) & \(c+d\rho_1\mathbf1_{\ell\nmid Q}\)\\
+\(\ell p,\ p\in\mathcal P\) & \(d\)\\
+Every other \(r\) & \(0\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two rows are bounded using \(L_Q^{(1)}\ll1/\log S\) and
+\eqref{eq:smallcd}. In the other two nonzero rows \(\NN r\asymp S\).
+Thus
+\begin{equation}
+\boxed{|\mathcal W^{(1)}_{r;Q}[m_Z]|
+\ll_\eps Z^\eps S^{-\eta}(\NN r)^\eta.}
+\label{eq:shifted}
+\end{equation}
+This remains uniform under extra polynomial holes. The table proves it without a multiplicativity assumption on \(m_Z\).
+
+For
+\[
+w_s(p)=(1-(\NN p)^{2-3s})^{-1},\qquad
+1<\sigma=\Rea s<5/4,
+\]
+the retained weighted Euler transfer gives the corresponding base harmonic bound uniformly in \(\Im s\).
+The same perturbation table uses \(w_s(\ell)/q\) and
+\(\sum_{p\in\mathcal P,p\nmid Q}w_s(p)/\NN p\), whose moduli are bounded by a constant and \(O(1/\log S)\), respectively. Hence
+\begin{equation}
+|\mathcal W^w_{r;Q}[m_Z]|
+\ll_{\sigma,\eps}Z^\eps S^{-\eta}(\NN r)^\eta.
+\label{eq:wshift}
+\end{equation}
+
+The generic common-prime expansion in the retained shifted bilinear identity, with \(F=\rad(f_1f_2)\), is
+\[
+\sum_{(\delta,QF)=1}
+\frac{\mu_K(\delta)w_s(\delta)^2}{(\NN\delta)^{3s}}
+\mathcal W^w_{f_1\delta;QF}[m_Z]\,
+\mathcal W^w_{f_2\delta;QF}[m_Z].
+\]
+It comes from expanding the common-prime factor in
+\(w_s(\rad(n_1n_2))\); it is valid for arbitrary squarefree-supported coefficients. Applying \eqref{eq:wshift} bounds it by
+\[
+O_{\sigma,\eps}\!
+\left(Z^\eps S^{-2\eta}(\NN f_1\NN f_2)^\eta\right),
+\]
+since the remaining \(\delta\) series converges.
+The deletion-first proof then retains the source norm
+\begin{equation}
+\sum_{u,v}|\mathfrak G^m_{u,v;b}(\sigma+i\tau)|^2
+\ll_{\sigma,\eps}Z^\eps(1+|\tau|)^4
+S^{-4\eta}V_0^{2\eta}
+\mathcal B(X\sqrt{V_0/A},A).
+\label{eq:sourceconsumer}
+\end{equation}
+Here \(V_0\) denotes the inverse-product dyadic length, to distinguish it from the profile \(V\). The source, fixed denominator, natural numerator valuations, holes and common profiles are exactly those of \cite[Section 5]{attack}.
+The retained source function is
+\[
+\begin{split}
+\mathcal B(N,A)={}&NA+
+\min(N,A)^{2/3}\max(N,A)^{1/3}\sqrt N\,A\\
+&+\min(N,A)^{1/3}\max(N,A)^{2/3}(\sqrt N\,A)^{2/3}.
+\end{split}
+\]
+The residual deletion series has exponent
+\(-\sigma-1/4+\eta+\eps<-1\), because \(\eta=1/8<1/4\).
+At this seed the squared gain is \(S^{-1/2}V_0^{1/4}\), and
+\(\beta_m\) has support \(V_0\ll S^2\asymp Z\).
+
+\begin{remark}
+Equation \eqref{eq:sourceconsumer} is an eligible \emph{rational-cell continuous-source} consumer of the new inverse. It is not a bound for the complete direct scalar \eqref{eq:C}, and it does not cancel separate rational-cell poles. The proof identifies the harmonic-row criterion needed by this consumer; bounded coefficients alone would not justify the transfer.
+\end{remark}
+
+\section{An optional common inverse cancelling the aggregate exactly}
+
+The profile-independent rational inverse is the main continuation choice. A second construction proves that a common vector can also cancel the entire aggregate pole \emph{exactly}, if dependence on \(H,\Phi\) is allowed.
+
+Write
+\[
+w_h=\vartheta_1(h)\Phi(\NN h/H)(\NN h)^{-1/3},
+\quad W=\sum_h w_h,\quad
+\langle f\rangle=W^{-1}\sum_h w_hf_h.
+\]
+Every \(h\) sum in this section is over good squarefree physical rows.
+Lemma \ref{lem:row} gives the weighted proportion
+\[
+\frac{\sum_{\ell\nmid h}w_h}{W}\longrightarrow
+\varrho(\ell)=\frac56.
+\]
+This includes the physical \(\vartheta_1(h)\) weight.
+Using the same \(S,\ell,\mathcal P\), set
+\[
+L_h=\sum_{\substack{p\in\mathcal P\\p\nmid h}}\frac1{\NN p+1},
+\quad
+K_h=L_h^2-\sum_{\substack{p\in\mathcal P\\p\nmid h}}\frac1{(\NN p+1)^2},
+\quad L=\sum_{p\in\mathcal P}\frac1{\NN p+1}.
+\]
+For \(\NN h\le Z^C\), only \(O_C(1)\) reservoir primes divide \(h\).
+Thus \(L_h\sim L\) and \(K_h\sim L^2\) uniformly.
+At \(H=Z^{31/32}\) there is eventually at most one such prime in each row.
+
+Put
+\[
+\begin{gathered}
+Q=\langle T_h^{(1)}[m_0]\rangle,\quad
+A=\langle L_hM_h^{(1)}(S)\rangle,\quad
+B=\rho_1\langle\mathbf1_{\ell\nmid h}L_hM_{h\ell}^{(1)}(S)\rangle,\\
+K_0=\langle K_h\rangle,\qquad
+J=\rho_1\langle\mathbf1_{\ell\nmid h}K_h\rangle
+\sim\frac16L^2>0.
+\end{gathered}
+\]
+The exact aggregate expansion is
+\[
+\langle T_h^{(1)}[m_{c,d}]\rangle
+=Q+2cA+2dB+c^2K_0+2cdJ.
+\]
+Again there is no \(d^2\) term. The seed and signed Gram identity give
+\[
+|Q|\ll_\eps Z^\eps S^{-2\eta},\qquad
+|A|+|B|\ll_\eps Z^\eps L S^{-\eta}.
+\]
+With \(E=(|A|+|B|)/L+\sqrt{|Q|}\), choose zero corrections if \(E=0\); otherwise choose
+\[
+c=\frac{2LE}{J},\qquad
+d=-\frac{Q+2cA+c^2K_0}{2(B+cJ)}.
+\]
+The denominator satisfies \(B+cJ\ge LE>0\).
+These coefficients are \(O_\eps(Z^\eps S^{-\eta}\log S)=o(1)\), so the same support, boundedness, all-ideal inverse and shifted-row arguments apply.
+The full aggregate is zero:
+\[
+\sum_hw_hT_h^{(1)}[m]=0,\qquad P_m=0.
+\]
+Individual row forms need not vanish. The vector is common across \(h\), but uses the row weights in its definition; arbitrary smooth weights need not give rational coefficients.
+
+For any two admissible annular inverses, the exact bookkeeping is
+\begin{equation}
+C_m-C_n=P_n-P_m.
+\label{eq:invariance}
+\end{equation}
+Thus the exact zero-pole choice has \(C_m=-L_{H,Z}\).
+Cancelling a pole transfers its contribution into the continuous representation. Equation \eqref{eq:invariance} prevents counting this change as a saving in the complete scalar.
+
+\section{A complete paid sector of the continuous scalar}
+
+\subsection{The original product labels}
+
+The retained natural-hole mean is
+\begin{equation}
+\sum_{n,a}|\psi_{QaD(n,a)}(e_0na^2,\sigma+i\tau)|^2
+\ll_{\sigma,\eps}Z^\eps(1+|\tau|)^4
+(\NN e_0)^{1/2}\mathcal B(N,A),
+\label{eq:natural}
+\end{equation}
+for \emph{any selected} \(D(n,a)\mid\rad(na)\), with the stated natural numerator conditions, squarefree \(a\), \((n,a)=1\), and a fixed squarefree multiplier \(e_0\) coprime to \(naQ\).
+This uniform quantifier is part of the retained theorem. Its source proof includes the natural cube valuations and holes \cite[Section 5]{attack}.
+
+Choose \(a=e_0=Q=1\), \(n=rh\), \(D(n,1)=n\).
+Since \(\mathcal B(N,1)=2N+N^{5/6}\ll N\), and each squarefree ideal has divisor-subpower many factorizations, it follows that
+\[
+\sum_{\substack{\NN r\asymp R,\ \NN h\asymp H\\
+                 r,h\ {\sfq},\ (r,h)=1}}
+|\psi_{rh}(rh,\sigma+i\tau)|^2
+\ll_{\sigma,\eps}(RH)^{1+\eps}(1+|\tau|)^4.
+\]
+For any finite squarefree-supported inverse with \(|m|\le M\), uniformly in \(Z\),
+\(|\beta_m(r)|\le M^2\tau_K(r)\).
+Its squared coefficient norm before division by \(D_H\) is
+\[
+\ll_\eps(RH)^\eps R^{2-2\sigma}H^{2/3}.
+\]
+Cauchy and smooth Mellin decay therefore prove
+\begin{equation}
+|C_{m,R}|
+\ll_{\sigma,\eps}
+Z^{\sigma-1/2+\eps}H^{1/2}R^{3/2-\sigma}.
+\label{eq:dyadic}
+\end{equation}
+For each requested \(\eps>0\), choose
+\(\sigma=1+\delta(\eps)\), with \(\delta>0\) sufficiently small and fixed before \(Z\) grows. As \(R\ll Z\), allocating the factor \((Z/R)^\delta\) gives
+\begin{equation}
+|C_{m,R}|\ll_\eps Z^{1/2+\eps}H^{1/2}R^{1/2}.
+\label{eq:simpledyad}
+\end{equation}
+It would be incorrect to fix a positive \(\delta\) once and absorb it into every \(\eps\).
+The full completed value is independent of the permissible line by the retained continuation and decay.
+
+\subsection{Exact deletion and the stronger surviving-label decomposition}
+
+The exact numerator-deletion identity is
+\begin{equation}
+G(rh)\psi_{rh}(rh,s)=w_s(r)
+\sum_{d\mid r}\mu_K(d)(\NN d)^{3/2-2s}
+G(rh/d)\psi_h(rh/d,s).
+\label{eq:deletion}
+\end{equation}
+Set \(r=ed\), retaining squarefreeness and \((e,d)=1\). Define
+\begin{equation}
+\mathcal D_m(e,h;s)=
+\sum_{\substack{d\ {\sfq}\\(d,eh)=1}}
+\mu_K(d)\beta_m(ed)w_s(ed)(\NN d)^{2-3s}.
+\label{eq:D}
+\end{equation}
+This sum is finite because \(\beta_m\) is finitely supported.
+The inner sum in \eqref{eq:C} becomes exactly
+\begin{equation}
+\sum_{\substack{e\ {\sfq}\\(e,h)=1}}
+(\NN e)^{1/2-s}\mathcal D_m(e,h;s)
+G(eh)\psi_h(eh,s).
+\label{eq:folded}
+\end{equation}
+Every original inverse product \(r=ed\), Gauss phase, hole and profile is retained. The exponent \(2-3s\) is the sum of the original \(r^{1/2-s}\) contribution and the deletion factor \(d^{3/2-2s}\).
+
+For fixed \(\sigma>1\),
+\begin{equation}
+|\mathcal D_m(e,h;\sigma+i\tau)|
+\ll_{\sigma,M,\eps}(\NN e)^\eps
+\label{eq:Dnorm}
+\end{equation}
+uniformly in \(h,\tau\) and the inverse support.
+Indeed \(\beta_m(ed)\ll M^2 2^{\omega(e)}2^{\omega(d)}\) on squarefree coprime products, and
+\[
+\sum_{d\ {\sfq}}2^{\omega(d)}|w_s(d)|(\NN d)^{2-3\sigma}
+\]
+has a convergent Euler product because \(3\sigma-2>1\).
+This is absolute summability of the deletion expansion, not a claim that the original Gauss Dirichlet series converges absolutely here.
+
+For a dyad \(\NN e\asymp E\), pool \(n=eh\).
+The hole \(h\) divides the squarefree numerator \(n\).
+At each fixed \(s\), choose an admissible hole maximising
+\(|\psi_h(n,s)|\) for each \(n\) solely to bound the nonnegative norm sum.
+The any-selected-hole quantifier in \eqref{eq:natural} and divisor multiplicity give
+\[
+\sum_{\NN e\asymp E,\ \NN h\asymp H}
+|\psi_h(eh,s)|^2
+\ll_{\sigma,\eps}(EH)^{1+\eps}(1+|\tau|)^4.
+\]
+This pointwise selection is never substituted into the analytic integral or its source definition. If only a fixed-hole source theorem were retained, this step would require an additional proof.
+
+Combining this mean with \eqref{eq:Dnorm} repeats \eqref{eq:dyadic} and \eqref{eq:simpledyad} with \(E\) in place of \(R\).
+Let \(C_m^{\rm fold}(e\le E_0)\) denote the contribution of
+\(\NN e\le E_0\) in \eqref{eq:folded}, with all \(d\) retained.
+
+\begin{theorem}[The complete small surviving-label sector]\label{thm:paid}
+For the inverse of Theorem \ref{thm:inverse}, and the unchanged geometry and profiles,
+\begin{equation}
+\boxed{
+C_m^{\rm fold}(e\le Z^{31/800})
+=O_\eps(Z^{803/800+\eps}).}
+\label{eq:paid}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The dyadic bound is
+\(O_\eps(Z^{63/64+\eps}E^{1/2})\), since
+\((1+31/32)/2=63/64\).
+Sum the dyads up to \(E_0=Z^{31/800}\) and allocate the logarithmic loss. The exact exponent is
+\[
+\frac{63}{64}+\frac12\frac{31}{800}
+=\frac{803}{800}.
+\]
+The argument bounds the complete term including all \(d\), not just original products \(r\le E_0\).
+\end{proof}
+
+\section{What the existing norm estimates cannot supply}
+
+\subsection{The direct deletion coefficient has a nonzero limit}
+
+Suppose \(m=\mu_K\) through \(S\), \(|m|\le M\), and \(m\) is finite and squarefree-supported. For squarefree \(\NN e\le S\), \((e,h)=1\), and fixed \(\sigma>1\), one has
+\begin{align}
+\mathcal D_m(e,h;s)
+={}&\mu_K(e)2^{\omega(e)}w_s(e)
+\prod_{\substack{p\ {\rm good}\\p\nmid eh}}
+\frac{1+(\NN p)^{2-3s}}{1-(\NN p)^{2-3s}}
+\notag\\
+&+O_{\sigma,M,\eps}\!
+\left((\NN e)^\eps(S/\NN e)^{3-3\sigma+\eps}\right).
+\label{eq:Dlimit}
+\end{align}
+For \(\NN(ed)\le S\), every divisor lies in the unchanged core, so
+\[
+\beta_m(ed)=\mu_K(ed)2^{\omega(ed)},\qquad
+\mu_K(d)\beta_m(ed)=\mu_K(e)2^{\omega(e)}2^{\omega(d)}.
+\]
+Extending those exact values gives the Euler product in
+\eqref{eq:Dlimit}; its local factor is
+\[
+1+2w_s(p)(\NN p)^{2-3s}
+=\frac{1+(\NN p)^{2-3s}}{1-(\NN p)^{2-3s}}.
+\]
+The difference is confined to \(\NN d>S/\NN e\).
+The divisor bound and partial summation give the displayed tail uniformly in holes and height. For convergence as \(S/\NN e\to\infty\), choose the loss below \(3(\sigma-1)\).
+
+At \(e=1\), real \(s=\sigma>1\), every Euler factor is at least one. Thus
+\[
+\Rea\mathcal D_m(1,h;\sigma)\ge\frac12
+\]
+for all sufficiently large \(S\), uniformly in \(h\).
+The free-inverse harmonic saving from \eqref{eq:sourceconsumer} cannot be transplanted into this coefficient as a uniform negative power of \(S\).
+The sector containing \(e=1\) is already paid by Theorem \ref{thm:paid}. This is a limitation of that coefficient argument, not an obstruction to the remaining signed estimate.
+
+\subsection{The actual coefficient norm is sharp in exponent}
+
+Pooling the original \(r,h\) variables first produces
+\[
+A_n(s)=
+\sum_{\substack{rh=n\\\NN r\asymp R}}
+\beta_m(r)(\NN r)^{1/2-s}
+(\NN h)^{-1/6}\Phi(\NN h/H).
+\]
+Choose distinct prime ideals \(p,q\) in fixed disjoint subintervals of the unchanged core \(\NN p,\NN q\asymp\sqrt Z\), and a prime ideal \(h\) in a fixed interval on which \(\Phi(\NN h/H)\) is bounded below. Their product \(r=pq\) lies in a fixed constant-size annulus of norm \(\asymp Z\). For large \(Z\),
+\[
+m(p)=m(q)=-1,\quad m(pq)=0,\quad\beta_m(pq)=2,
+\qquad
+\NN p,\NN q\ll H\ll\NN(pq).
+\]
+For \(n=pqh\), the only divisor in the row-profile support is \(h\), so \(A_n\) has a single contributing row and no internal divisor cancellation.
+The fixed-field prime ideal theorem supplies
+\(\gg ZH/(\log Z)^3\) distinct such ideals.
+Consequently
+\begin{equation}
+\sum_n|A_n(\sigma+i\tau)|^2
+\gg R^{2-2\sigma}H^{2/3}(\log Z)^{-3},
+\qquad R\asymp Z.
+\label{eq:sharp}
+\end{equation}
+This matches the coefficient upper bound in exponent for the actual common inverse. It is not a lower bound for \(C_m\): the actual source values can cancel against this vector.
+
+At \(R\asymp Z\), the generic direct Cauchy estimate is only
+\[
+C_{m,R}=O_\eps(Z^{95/64+\eps}),
+\]
+which is worse than the retained \(Z^{33/32+\eps}\) full-scalar seed.
+The new support, or pooling \(rh\), does not supply the missing signed improvement by making the coefficient norm small.
+
+\subsection{Geometry and fixed smoothing preserve the missing boundary gap}
+
+With \(H=Z^h\), the physical scalar target for a boundary \(\beta\) is
+\[
+\gamma(\beta,h)=\beta+h/3-1/6.
+\]
+The physical approximation error is absorbable if
+\(h\ge7/2-3\beta\). For a hard inverse of cutoff \(Z^u\), the original pole bound is within this target if
+\(u\ge4(1-\beta)\).
+At \(\beta=339/400\), these thresholds are \(h=383/400\), \(u=61/100\). The seed-to-target difference remains
+\[
+\left(\frac78+h/3-\frac16\right)
+-\left(\beta+h/3-\frac16\right)=\frac{11}{400}.
+\]
+The main theorem here keeps the original \(h=31/32\).
+
+Even if every finite-alias loss were removed, the retained absolute continuous-cell upper estimate on its \(A=V_0=Z,\ D=B\) block has exponent
+\(11/4-h-u/2\). Its squared-cell target is
+\(2\beta+2/3-4h/3\). For the stated admissible geometry and \(u\le1\), their difference is at least
+\[
+\frac{11}{4}-3\beta=\frac{83}{400}.
+\]
+This diagnoses a limitation of those upper bounds, not a lower bound for a signed assembly.
+
+A fixed logarithmic primitive multiplies a Mellin transform by \(1/s\); fixed repeated primitives multiply by \(s^{-k}\). These factors do not remove a pole with real part \(>\beta>0\).
+The same applies to a fixed smoothing factor that is nonzero at the relevant zero. A scale-dependent widening kernel would change the detector and requires new support, derivative and source estimates.
+These observations explain why the next step must use the actual source correlation.
+
+\section{The exact remaining theorem and its consequence}
+
+Use the profile-independent \(m_Z\) of Theorem \ref{thm:inverse} throughout.
+Define
+\begin{align}
+\mathcal C_>(Z)={}&
+\frac1{2\pi iD_H}\int_{(\sigma)}
+\widehat V(s-1/2)Z^{s-1/2}
+\sum_{h\ {\sfq}}\frac{\Phi(\NN h/H)}{(\NN h)^{1/6}}
+\notag\\
+&\quad\times
+\sum_{\substack{e\ {\sfq},\ (e,h)=1\\
+                 Z^{31/800}<\NN e\ll Z}}
+(\NN e)^{1/2-s}\mathcal D_{m_Z}(e,h;s)
+G(eh)\psi_h(eh,s)\,ds.
+\label{eq:remaining}
+\end{align}
+The upper support condition is exactly \(\beta_{m_Z}(ed)\ne0\) inside
+\eqref{eq:D}; the notation \(\NN e\ll Z\) records its consequence and imposes no additional truncation.
+The line is any \(1<\sigma<5/4\); when bounding paid sectors, take
+\(\sigma=1+\delta(\eps)\) as in Section 7.
+The integral retains the actual analytic source and the shared fixed Mellin profile.
+
+This line independence holds for each folded component separately.
+For fixed \(Z\), its \(h,e,d\) sums are finite.
+The DDDS removal-of-coprimality lemma, part (ii), with
+\(\alpha=h,\ \beta=1,\ r=e\), expresses
+\(\psi_h(eh,s)\) as a finite divisor sum of unrestricted
+\(\psi(eh/f,s)\), divided by \(\Delta_h(s)\).
+The DDDS poles-and-convexity lemma makes the unrestricted source holomorphic for
+\(\Rea s>1\) except possibly at \(4/3\); the zeros of
+\(\Delta_h\) and the poles of the finite \(w_s\) factors lie on
+\(\Rea s=2/3\).
+Thus each fixed-\(Z\) small or large folded integrand is holomorphic and of polynomial height growth on closed substrips
+\(1<\Rea s<5/4\).
+Rapid decay of \(\widehat V\) permits a rectangular contour shift with no residue.
+The component \(\mathcal C_>(Z)\) is therefore a single well-defined quantity as
+\(\delta(\eps)\) varies; no height-dependent maximizing hole enters this argument
+\cite[Section 6, removal-of-coprimality and poles-and-convexity lemmas]{ddds}.
+
+\begin{theorem}[Sufficient remaining scalar statement]\label{thm:remaining}
+Assume the retained interfaces of Section 1.
+If, for every \(\eps>0\), there are finite constants \(C_\eps,Z_\eps\) such that
+\begin{equation}
+\boxed{\Rea\mathcal C_>(Z)\ge
+-C_\eps Z^{803/800+\eps}
+\qquad(Z\ge Z_\eps,\ Z\ {\rm real}),}
+\label{eq:open}
+\end{equation}
+then \(\HK{339/400}\), hence \(\Hz{339/400}\).
+The opposite one-sided upper bound is also sufficient.
+With the additional retained heat premises \(\mathsf P_{\rm heat}\), this implies \eqref{eq:heat}.
+\end{theorem}
+
+\begin{proof}
+Theorem \ref{thm:paid} gives
+\(C_{m_Z}=\mathcal C_>+O_\eps(Z^{803/800+\eps})\).
+Combine \eqref{eq:open}, \eqref{eq:PC} and
+\eqref{eq:polefinal}. Taking real parts yields
+\(\Rea L\le O_\eps(Z^{803/800+\eps})\).
+The physical error in \eqref{eq:physical} is smaller than this target.
+Divide by the positive \(a_HZ^{5/32}\):
+\[
+S_u(Z)\le O_\eps(Z^{339/400+\eps})
+       +O_\eps(Z^{27/32+\eps})
+\ll_\eps Z^{339/400+\eps}.
+\]
+
+For completeness, the retained Mellin identity is
+\[
+\int_0^\infty S_u(Z)Z^{-s}\frac{dZ}{Z}
+=\widehat u(s)\frac{\mathcal H(s)}{\zeta_K(s)},
+\]
+initially for \(\Rea s>1\), with \(\mathcal H\) holomorphic and nonzero on \(\Rea s>0\).
+The reciprocal is holomorphic near every positive real point:
+for \(0<s<1\), \(\zeta(s)<0\) by the alternating eta representation, while
+\[
+L(s,\chi_{-3})=
+\sum_{n\ge0}\bigl((3n+1)^{-s}-(3n+2)^{-s}\bigr)>0.
+\]
+At \(s=1\) the reciprocal has a zero; above one the Euler products apply.
+
+For any \(a>339/400\), choose a loss smaller than \(a-339/400\).
+Then \(g(Z)=C_aZ^a-S_u(Z)\) is eventually nonnegative.
+If its Mellin abscissa of convergence exceeded \(a\), Landau's positivity argument would force a singularity at that positive real abscissa, contradicting the stated continuation.
+Equivalently, the nonnegative integral moments in a Taylor expansion and monotone convergence would extend convergence across that abscissa.
+Thus the transform of \(S_u\) is holomorphic on \(\Rea s>a\).
+Neither \(\widehat u\) nor \(\mathcal H\) can cancel a Dedekind-zeta zero there. Let \(a\downarrow339/400\).
+The factorisation \(\zeta_K=\zeta L(\cdot,\chi_{-3})\) then gives the ordinary half-plane.
+For the opposite orientation apply the same argument to \(-S_u\).
+Finally invoke the separate retained implication \eqref{eq:heat}.
+\end{proof}
+
+\begin{findingbox}
+\textbf{Proof status at the continuation point.}
+Theorem \ref{thm:remaining} proves an implication.
+Inequality \eqref{eq:open} itself has not been proved.
+The full scalar seed is still \(33/32+\eps\).
+The pole construction and paid small-label sector remove specific obligations from the representation; neither supplies the remaining \(11/400\) saving in its signed large-label correlation.
+\end{findingbox}
+
+\section{Verification, evidence and continuation instructions}
+
+\subsection{What the finite checks establish}
+
+The exact algebra checker uses rational arithmetic and an ideal monoid that keeps the two split prime ideals of equal norm distinct. It verifies both inverse variants independently by double sums, not only by substituting the derived quadratic formula.
+
+\begin{center}
+\begin{tabular}{P{0.64\linewidth}r}
+\toprule
+Check & Count/result\\
+\midrule
+Aggregate quadratic matrix entries & 9 passed\\
+Profile-independent \(\vartheta_2\) matrix entries & 9 passed\\
+Shifted-row identities, including overlapping holes & 44 passed\\
+Both \(d^2\) coefficients & Exactly zero\\
+Cancellation and denominator positivity & Exact\\
+Good prime ideals enumerated through norm 1599 & 248\\
+All good ideals enumerated through norm 1599 & 644\\
+Annular ideals, norms 800--1599 & 319\\
+Nonsquarefree ideals in that annulus & 43\\
+All-ideal reconstruction for both variants & All passed\\
+\bottomrule
+\end{tabular}
+\end{center}
+The smaller norm interval 800--1200 contains 156 ideals, including 19 nonsquarefree ideals, and also passes. The extended interval activates nine ideals involving the \(c\) correction and one involving the \(d\) correction, including \(\ell^2\cdot97a\) of norm 1552. The base cutoff has \(S^2=1600\), and the maximum inverse support norm is 508, below the annulus.
+At this deliberately small test scale the correction coefficients are not asserted to be bounded by one. Eventual boundedness is proved analytically by \eqref{eq:smallcd}.
+
+The independent accounting checker verifies the exact exponent and sign accounting for the one-sided implication, including every paid error, and the retained heat endpoint. The analytic implication is proved in Section 9. With both retained source texts it passes 57 arithmetic and text-binding checks; a portable run with only the heat theorem has 55.
+The exact endpoint is
+\[
+\frac{990228592638164973824531588477}
+ {9903520314283042199192993792000}
+=0.099987535867426735080934048075\ldots
+<0.099987535868.
+\]
+This reassembles the retained rational endpoint. It does not rerun the historical interval enclosures or 12,793 comparison arcs.
+
+\subsection{Bundle contents and scope}
+
+The bundle includes this PDF and editable TeX, the full construction note, direct scalar analysis, independent scale/contour review, final interface review, both checkers, their receipts and logs, unchanged retained source texts, and a SHA-256 manifest. The source register distinguishes historical premises from new deductions and finite checks.
+
+The baseline is the preceding corpus audit and the pinned November 7 continuation commit
+\[
+\texttt{4ba185268c7705cc570fb628bf91b463a68d5ca2}
+\]
+in \path{Dale-Dug/de-bruijn-newman-0107965}.
+No claim is made that all historical proofs or their numerical producers were rerun in this continuation. Original source files are preserved.
+
+\subsection{The next mathematical obligation}
+
+The next proof should target \eqref{eq:open} with the explicit inverse
+\eqref{eq:cd} and coefficient \eqref{eq:D}.
+It must retain the actual \(G(eh)\psi_h(eh,s)\) correlation, its hole \(h\), the common Mellin profile, and all sufficiently large real scales.
+The completed small-label sector need not be paid again.
+Independent absolute estimates for every remaining dyad would be stronger than necessary: the target is one coherent one-sided integral.
+
+Any replacement argument must identify which inverse it uses and recheck its source interface. Combining a pole from one inverse with a continuous component from another would violate \eqref{eq:PC}. The exact relation \eqref{eq:invariance} provides an immediate consistency check.
+Fixed smoothing, coefficient norm savings contradicted by \eqref{eq:sharp}, and a direct transfer of the free-deletion gain contradicted by \eqref{eq:Dlimit} do not supply a missing power.
+Actual cancellation in the remaining source is still available; these results do not rule it out.
+
+\begin{thebibliography}{9}
+\bibitem{attack}
+Dale James Raymond, \emph{The \(27/32\) attack: signed source estimates, exact scalar pole cancellation, and the conditional \(\Lambda<0.10\) consequence}, 3 November 2026.
+Supplied Dropbox source \path{Attack_27_32_20261103.tex}; particularly Sections 1--6, equations labelled \path{eq:HM}, \path{eq:inverse}, \path{eq:physical}, \path{eq:PC}, \path{eq:Cscalar}, \path{eq:signedGram}, \path{eq:naturalhole}.
+Copied unchanged in the bundle.
+
+\bibitem{audit}
+\emph{Raymond Lambda Corpus Audit}, 8 November 2026, and its independent retuning proof \path{arithmetic_bridge_08475.md}.
+The complete prior audit records the source and version inventory; the retuning proof is included here as a retained input.
+
+\bibitem{heat}
+Dale James Raymond, \emph{Revised Probe Conditional Theorem}, 22 October 2026, continuation d, in the supplied Lambda Probe Redesign and Arithmetic Proof Package.
+\path{REVISED_PROBE_CONDITIONAL_THEOREM.md}, copied unchanged.
+SHA-256:
+\path{d6f1f9008d70b2f6372604dbd677080f0129eccff457d59c88259627c99bb5a4}.
+
+\bibitem{ddds}
+C. David, A. de Faveri, A. Dunn and J. Stucky,
+\emph{Non-vanishing for cubic Hecke \(L\)-functions},
+arXiv:2410.03048v3. Exact source identities, continuation and residue inputs are used through the audited supplied source chain.
+\url{https://arxiv.org/abs/2410.03048}.
+
+\bibitem{df}
+A. de Faveri, \emph{Optimal large sieve for fixed order characters},
+arXiv:2610.04045v1.
+The source mean and its natural-hole applications are retained with the exact scope proved in the supplied continuation.
+\url{https://arxiv.org/html/2610.04045v1}.
+
+\bibitem{scope}
+OpenAI, \emph{The quasi-Riemann hypothesis: formalisation scope}.
+The principal Dedekind/Hecke \(7/8\) input is retained as specified in the corpus; no Lean replay is claimed here.
+\url{https://github.com/openai/math/blob/main/lean/docs/003.md}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,96 @@
+{
+  "schema": "RAYMOND_COMMON_INVERSE_SOURCE_REGISTER_V1",
+  "date": "2026-11-08",
+  "timezone": "Australia/Melbourne",
+  "prior_repository": "Dale-Dug/de-bruijn-newman-0107965",
+  "prior_branch": "continuation/2026-11-07-strip-force",
+  "prior_commit": "4ba185268c7705cc570fb628bf91b463a68d5ca2",
+  "new_research_branch": "continuation/2026-11-08-common-inverse",
+  "retained_sources": [
+    {
+      "bundled_path": "retained_inputs/Attack_27_32_20261103.tex",
+      "original_local_source": "/workspace/scratch/ca0bcb7da64b/audit_work/dropbox_text/Attack_27_32_20261103.tex",
+      "bytes": 33846,
+      "sha256": "738bfbe42d649f903f9e1758a13dcee086e14126aaa6e8719ae9a4f3e61f5947",
+      "role": "Complete scalar, all-ideal inverse, harmonic seed, signed Gram and natural-hole source mean",
+      "source_locators": [
+        "eq:HM",
+        "eq:inverse",
+        "eq:physical",
+        "eq:PC",
+        "eq:Pscalar",
+        "eq:Cscalar",
+        "eq:signedGram",
+        "eq:naturalhole",
+        "Sections 1-6"
+      ],
+      "copied_byte_for_byte": true,
+      "original_modified": false
+    },
+    {
+      "bundled_path": "retained_inputs/REVISED_PROBE_CONDITIONAL_THEOREM.md",
+      "original_local_source": "/workspace/scratch/ca0bcb7da64b/audit_work/heat_sources/conditional_d/Lambda_Probe_Redesign_and_Arithmetic_Proof_Package_2026-10-22/continuation_20261022d/root_analysis/REVISED_PROBE_CONDITIONAL_THEOREM.md",
+      "bytes": 14932,
+      "sha256": "d6f1f9008d70b2f6372604dbd677080f0129eccff457d59c88259627c99bb5a4",
+      "role": "Retained October 22 H_zeta(339/400) conditional heat converter and exact endpoint assembly",
+      "source_locators": [
+        "Sections 1-5; complete physical/global hypotheses retained; 12793 historical arcs not rerun"
+      ],
+      "copied_byte_for_byte": true,
+      "original_modified": false
+    },
+    {
+      "bundled_path": "retained_inputs/arithmetic_bridge_08475.md",
+      "original_local_source": "/workspace/scratch/ca0bcb7da64b/audit_work/arithmetic_bridge_08475.md",
+      "bytes": 12273,
+      "sha256": "aaa78b7ec30b078808bbd5554ba89035590161ce9dba15e217261d092051695d",
+      "role": "Prior audit's all-scale one-sided bridge at exponent 803/800",
+      "source_locators": [
+        "Sections 1-3"
+      ],
+      "copied_byte_for_byte": true,
+      "original_modified": false
+    },
+    {
+      "bundled_path": "retained_inputs/Raymond_Lambda_Corpus_Audit_20261108_Bundle.zip",
+      "original_local_source": "/workspace/scratch/ca0bcb7da64b/output/Raymond_Lambda_Corpus_Audit_20261108_Bundle.zip",
+      "bytes": 477609,
+      "sha256": "26a50d6343c324c31c8771a603b37a2979b99b38c04152d0e96511f2af30fb65",
+      "role": "Unchanged preceding audit package; historical evidence retained without new producer claims",
+      "source_locators": [
+        "SHA256SUMS.txt and source_inventory.json inside archive"
+      ],
+      "copied_byte_for_byte": true,
+      "original_modified": false
+    }
+  ],
+  "primary_literature_locators": [
+    {
+      "url": "https://arxiv.org/abs/2410.03048",
+      "retained_local_source": "/workspace/scratch/ca0bcb7da64b/audit_work/heat_sources/Full_Carryover_20261103/prior/small_gcd_advance/work/advances/source_audit/sources/ddds_v3/main.tex",
+      "sha256": "ecf0e552919eb98bd39927201c5f7ef67076a48b7af1689d4adc26e6bb0b8b06",
+      "bytes": 314345,
+      "locators": [
+        "v3 Section 6",
+        "psirsdef",
+        "psi_coprimality_lemma(ii)",
+        "psi_convexity_lemma"
+      ],
+      "full_third_party_text_republished": false
+    },
+    {
+      "url": "https://arxiv.org/html/2610.04045v1",
+      "retained_local_source": "/workspace/scratch/ca0bcb7da64b/audit_work/heat_sources/Full_Carryover_20261103/prior/small_gcd_advance/work/advances/source_audit/sources/defaveri_v1/main.tex",
+      "sha256": "c7c4d5daff66aa1b0164a3c8788689775f9117870cd3a704595e0d3d11a7f22b",
+      "bytes": 102851,
+      "locators": [
+        "Cubic conductor-pair mean, with natural-hole application retained from Attack source"
+      ],
+      "full_third_party_text_republished": false
+    }
+  ],
+  "excluded_new_inputs": [
+    "Planat-provided manuscripts or certificates"
+  ],
+  "scope": "New deductions use explicitly retained analytic premises; those premises and all historical producers are not re-proved by this package."
+}

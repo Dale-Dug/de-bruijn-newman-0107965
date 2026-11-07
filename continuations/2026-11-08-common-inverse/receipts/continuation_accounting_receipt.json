@@ -1,0 +1,624 @@
+{
+  "schema": "SCALAR_CONTINUATION_EXACT_ACCOUNTING_V1",
+  "status": "PASS_EXACT_ACCOUNTING_ONLY",
+  "audit_date": "2026-11-08",
+  "audit_timezone": "Australia/Melbourne",
+  "executed_at_utc": "2026-11-07T21:52:14.273536+00:00",
+  "arithmetic_backend": "Python standard-library fractions.Fraction and exact integer division",
+  "binary_floating_point_used_for_acceptance": false,
+  "check_count": 57,
+  "checks": [
+    {
+      "name": "harmonic_seed_complement",
+      "kind": "exact_equality",
+      "value": "1"
+    },
+    {
+      "name": "physical_multiplier_exponent",
+      "kind": "exact_equality",
+      "value": "5/32"
+    },
+    {
+      "name": "old_complete_scalar_exponent",
+      "kind": "exact_equality",
+      "value": "33/32"
+    },
+    {
+      "name": "new_complete_scalar_target",
+      "kind": "exact_equality",
+      "value": "803/800"
+    },
+    {
+      "name": "remaining_scalar_gap",
+      "kind": "exact_equality",
+      "value": "11/400"
+    },
+    {
+      "name": "gap_is_the_zero_boundary_gap",
+      "kind": "exact_equality",
+      "value": "11/400"
+    },
+    {
+      "name": "row_contour_real_part_before_small_loss",
+      "kind": "exact_equality",
+      "value": "7/16"
+    },
+    {
+      "name": "weighted_row_error_exponent",
+      "kind": "exact_equality",
+      "value": "5/48"
+    },
+    {
+      "name": "normalized_weighted_row_error",
+      "kind": "exact_equality",
+      "value": "-11/48"
+    },
+    {
+      "name": "improved_complete_pole_exponent",
+      "kind": "exact_equality",
+      "value": "313/512"
+    },
+    {
+      "name": "elementary_row_error_exponent",
+      "kind": "exact_equality",
+      "value": "1/6"
+    },
+    {
+      "name": "elementary_complete_pole_exponent",
+      "kind": "exact_equality",
+      "value": "43/64"
+    },
+    {
+      "name": "folded_source_base_exponent",
+      "kind": "exact_equality",
+      "value": "63/64"
+    },
+    {
+      "name": "paid_folded_label_cutoff_exponent",
+      "kind": "exact_equality",
+      "value": "31/800"
+    },
+    {
+      "name": "folded_sector_exactly_reaches_target",
+      "kind": "exact_equality",
+      "value": "803/800"
+    },
+    {
+      "name": "minimum_row_exponent",
+      "kind": "exact_equality",
+      "value": "383/400"
+    },
+    {
+      "name": "minimum_hard_inverse_exponent",
+      "kind": "exact_equality",
+      "value": "61/100"
+    },
+    {
+      "name": "old_hard_inverse_whole_pole_is_paid_at_one",
+      "kind": "exact_equality",
+      "value": "1"
+    },
+    {
+      "name": "shortest_hard_inverse_pole_reaches_target",
+      "kind": "exact_equality",
+      "value": "803/800"
+    },
+    {
+      "name": "retuned_native_energy_target",
+      "kind": "exact_equality",
+      "value": "403/400"
+    },
+    {
+      "name": "retuned_squared_cell_target",
+      "kind": "exact_equality",
+      "value": "107/100"
+    },
+    {
+      "name": "divided_physical_error_exponent",
+      "kind": "exact_equality",
+      "value": "27/32"
+    },
+    {
+      "name": "minimal_row_observation_error_reaches_beta",
+      "kind": "exact_equality",
+      "value": "339/400"
+    },
+    {
+      "name": "minimal_row_scalar_target",
+      "kind": "exact_equality",
+      "value": "1"
+    },
+    {
+      "name": "minimal_row_folded_cutoff",
+      "kind": "exact_equality",
+      "value": "17/400"
+    },
+    {
+      "name": "minimal_row_improved_pole",
+      "kind": "exact_equality",
+      "value": "3929/6400"
+    },
+    {
+      "name": "new_pole_is_strictly_below_elementary_pole",
+      "kind": "exact_condition",
+      "expression": "313/512 < 43/64"
+    },
+    {
+      "name": "both_pole_bounds_are_paid",
+      "kind": "exact_condition",
+      "expression": "313/512 < 803/800 and 43/64 < 803/800"
+    },
+    {
+      "name": "physical_error_is_paid",
+      "kind": "exact_condition",
+      "expression": "1 < 803/800"
+    },
+    {
+      "name": "folded_cutoff_is_a_proper_positive_sector",
+      "kind": "exact_condition",
+      "expression": "0 < 31/800 < 1"
+    },
+    {
+      "name": "physical_division_error_below_zero_target",
+      "kind": "exact_condition",
+      "expression": "27/32 < 339/400"
+    },
+    {
+      "name": "known_scalar_estimate_still_insufficient",
+      "kind": "exact_condition",
+      "expression": "33/32 > 803/800"
+    },
+    {
+      "name": "large_scalar_lower_bound_gives_L_upper_orientation",
+      "kind": "exact_equality",
+      "value": "-1"
+    },
+    {
+      "name": "large_scalar_upper_bound_gives_L_lower_orientation",
+      "kind": "exact_equality",
+      "value": "-1"
+    },
+    {
+      "name": "all_paid_errors_fit_the_same_scalar_target",
+      "kind": "exact_equality",
+      "value": "803/800"
+    },
+    {
+      "name": "positive_physical_division_returns_beta",
+      "kind": "exact_equality",
+      "value": "339/400"
+    },
+    {
+      "name": "prior_heat_input_beta_binding",
+      "kind": "source_text_binding",
+      "needle": "H_\\zeta(339/400)"
+    },
+    {
+      "name": "prior_heat_headline_binding",
+      "kind": "source_text_binding",
+      "needle": "\\frac{24996883967}{250000000000}"
+    },
+    {
+      "name": "prior_heat_terminal_time_binding",
+      "kind": "source_text_binding",
+      "needle": "\\frac{12793}{128000}"
+    },
+    {
+      "name": "prior_heat_terminal_square_binding",
+      "kind": "source_text_binding",
+      "needle": "\\frac{3345279816384862204004609}{39614081257132168796771975168}"
+    },
+    {
+      "name": "prior_heat_exact_endpoint_binding",
+      "kind": "source_text_binding",
+      "needle": "\\frac{990228592638164973824531588477}{9903520314283042199192993792000}"
+    },
+    {
+      "name": "prior_heat_strict_initial_square_binding",
+      "kind": "source_text_binding",
+      "needle": "\\frac{483025000001}{10^{12}}"
+    },
+    {
+      "name": "prior_heat_imported_framework_binding",
+      "kind": "source_text_binding",
+      "needle": "physical source identification, finite-head confinement, zero-motion interpretation, and global first-contact and cleanup premises"
+    },
+    {
+      "name": "prior_heat_full_probe_count_binding",
+      "kind": "source_text_binding",
+      "needle": "61 rational probe rows"
+    },
+    {
+      "name": "prior_heat_used_probe_count_binding",
+      "kind": "source_text_binding",
+      "needle": "first 60 rows"
+    },
+    {
+      "name": "source_exact_scalar_sign_binding",
+      "kind": "source_text_binding",
+      "needle": "L_{H,Z}=-P_m-C_m"
+    },
+    {
+      "name": "source_positive_physical_multiplier_binding",
+      "kind": "source_text_binding",
+      "needle": "0<c\\lea_H\\leC"
+    },
+    {
+      "name": "heat_initial_halfwidth",
+      "kind": "exact_equality",
+      "value": "139/200"
+    },
+    {
+      "name": "heat_initial_true_square",
+      "kind": "exact_equality",
+      "value": "19321/40000"
+    },
+    {
+      "name": "heat_strict_startup_square",
+      "kind": "exact_equality",
+      "value": "483025000001/1000000000000"
+    },
+    {
+      "name": "heat_exact_endpoint_assembly",
+      "kind": "exact_equality",
+      "value": "990228592638164973824531588477/9903520314283042199192993792000"
+    },
+    {
+      "name": "heat_printed_headline_decimal",
+      "kind": "exact_equality",
+      "value": "24996883967/250000000000"
+    },
+    {
+      "name": "heat_terminal_square_positive_and_small",
+      "kind": "exact_condition",
+      "expression": "0 < q_e < 1/10000"
+    },
+    {
+      "name": "heat_terminal_time_before_target",
+      "kind": "exact_condition",
+      "expression": "12793/128000 < 1/10"
+    },
+    {
+      "name": "heat_headline_covers_exact_endpoint",
+      "kind": "exact_condition",
+      "expression": "t_e + q_e/2 < 24996883967/250000000000"
+    },
+    {
+      "name": "heat_headline_strictly_below_goal",
+      "kind": "exact_condition",
+      "expression": "0.099987535868 < 0.1"
+    },
+    {
+      "name": "heat_headline_margin_to_goal",
+      "kind": "exact_equality",
+      "value": "3116033/250000000000"
+    }
+  ],
+  "portable_inputs": {
+    "required": "Only REVISED_PROBE_CONDITIONAL_THEOREM.md; use --heat-source or sibling retained_inputs/",
+    "optional": "Attack_27_32_20261103.tex, used only for two additional source-text bindings",
+    "scalar_sign_and_positive_multiplier_text_bound": true,
+    "scalar_identities_are_retained_assumptions_even_without_optional_text": true,
+    "prior_json_interval_or_FLINT_payload_required": false
+  },
+  "exponents": {
+    "kappa": {
+      "exact": "7/8",
+      "decimal_lower": "0.8750000000000000000000000000000000000000",
+      "decimal_upper": "0.8750000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "eta": {
+      "exact": "1/8",
+      "decimal_lower": "0.1250000000000000000000000000000000000000",
+      "decimal_upper": "0.1250000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "row_exponent_h": {
+      "exact": "31/32",
+      "decimal_lower": "0.9687500000000000000000000000000000000000",
+      "decimal_upper": "0.9687500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "target_zero_boundary_beta": {
+      "exact": "339/400",
+      "decimal_lower": "0.8475000000000000000000000000000000000000",
+      "decimal_upper": "0.8475000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "old_hard_inverse_exponent_u": {
+      "exact": "5/8",
+      "decimal_lower": "0.6250000000000000000000000000000000000000",
+      "decimal_upper": "0.6250000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "physical_multiplier_gamma": {
+      "exact": "5/32",
+      "decimal_lower": "0.1562500000000000000000000000000000000000",
+      "decimal_upper": "0.1562500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "old_scalar_exponent": {
+      "exact": "33/32",
+      "decimal_lower": "1.0312500000000000000000000000000000000000",
+      "decimal_upper": "1.0312500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "new_scalar_target": {
+      "exact": "803/800",
+      "decimal_lower": "1.0037500000000000000000000000000000000000",
+      "decimal_upper": "1.0037500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "remaining_scalar_exponent_gap": {
+      "exact": "11/400",
+      "decimal_lower": "0.0275000000000000000000000000000000000000",
+      "decimal_upper": "0.0275000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "row_contour_sigma_without_small_loss": {
+      "exact": "7/16",
+      "decimal_lower": "0.4375000000000000000000000000000000000000",
+      "decimal_upper": "0.4375000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "weighted_row_error_exponent": {
+      "exact": "5/48",
+      "decimal_lower": "0.1041666666666666666666666666666666666666",
+      "decimal_upper": "0.1041666666666666666666666666666666666667",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "normalized_row_error_exponent": {
+      "exact": "-11/48",
+      "decimal_lower": "-0.2291666666666666666666666666666666666667",
+      "decimal_upper": "-0.2291666666666666666666666666666666666666",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "complete_pole_exponent": {
+      "exact": "313/512",
+      "decimal_lower": "0.6113281250000000000000000000000000000000",
+      "decimal_upper": "0.6113281250000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "elementary_complete_pole_exponent": {
+      "exact": "43/64",
+      "decimal_lower": "0.6718750000000000000000000000000000000000",
+      "decimal_upper": "0.6718750000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "folded_source_base_exponent": {
+      "exact": "63/64",
+      "decimal_lower": "0.9843750000000000000000000000000000000000",
+      "decimal_upper": "0.9843750000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "paid_folded_label_cutoff": {
+      "exact": "31/800",
+      "decimal_lower": "0.0387500000000000000000000000000000000000",
+      "decimal_upper": "0.0387500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "minimum_row_exponent": {
+      "exact": "383/400",
+      "decimal_lower": "0.9575000000000000000000000000000000000000",
+      "decimal_upper": "0.9575000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "minimum_hard_inverse_exponent": {
+      "exact": "61/100",
+      "decimal_lower": "0.6100000000000000000000000000000000000000",
+      "decimal_upper": "0.6100000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "retuned_native_energy_exponent": {
+      "exact": "403/400",
+      "decimal_lower": "1.0075000000000000000000000000000000000000",
+      "decimal_upper": "1.0075000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "retuned_squared_cell_exponent": {
+      "exact": "107/100",
+      "decimal_lower": "1.0700000000000000000000000000000000000000",
+      "decimal_upper": "1.0700000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "physical_error_exponent_after_division": {
+      "exact": "27/32",
+      "decimal_lower": "0.8437500000000000000000000000000000000000",
+      "decimal_upper": "0.8437500000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "minimal_row_folded_cutoff": {
+      "exact": "17/400",
+      "decimal_lower": "0.0425000000000000000000000000000000000000",
+      "decimal_upper": "0.0425000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "minimal_row_complete_pole_exponent": {
+      "exact": "3929/6400",
+      "decimal_lower": "0.6139062500000000000000000000000000000000",
+      "decimal_upper": "0.6139062500000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    }
+  },
+  "one_sided_large_label_implication": {
+    "exact_decomposition": "C_total = C_fold_small + C_fold_large; L = -P - C_total",
+    "small_sector": "Ne <= Z^(31/800)",
+    "small_sector_absolute_bound": "O_epsilon(Z^(803/800+epsilon))",
+    "remaining_sector": "Ne > Z^(31/800), with the exact complete folded coefficient and original holes/profiles",
+    "missing_lower_bound": "Re C_fold_large >= -C_epsilon Z^(803/800+epsilon)",
+    "lower_bound_orientation": "Re C_large lower -> Re C_total lower -> Re L upper -> S_U upper",
+    "alternative_upper_bound_orientation": "Re C_large upper -> Re C_total upper -> Re L lower -> S_U lower",
+    "error_exponents": {
+      "small_folded_sector": "803/800",
+      "new_complete_pole": "313/512",
+      "physical_approximation": "1"
+    },
+    "positive_divisor_required": "a_H >= c > 0 uniformly; retain a_H exactly in any signed primitive",
+    "quantifier": "For every epsilon > 0, with finite constants, for all sufficiently large real Z",
+    "no_dyadic_only_or_finite_scale_substitution": true,
+    "detector_retained_inputs": [
+      "Exact physical and complete-source identities for the same inverse, holes and profiles",
+      "Fixed real smooth annular profile with Mellin transform nonzero on Re s > 0",
+      "Exact Mellin identity with holomorphic nonvanishing Euler correction",
+      "No positive-real zeros of zeta_K for K = Q(sqrt(-3))",
+      "Landau positivity transfer applied to an eventually nonnegative Mellin tail",
+      "Dedekind nonvanishing implies ordinary-zeta nonvanishing via zeta_K = zeta L(chi_-3)"
+    ],
+    "conclusion_if_missing_bound_is_proved": "H_K(339/400), hence H_zeta(339/400), then the retained conditional heat converter",
+    "missing_large_label_bound_proved_by_this_program": false
+  },
+  "retained_heat_converter": {
+    "input": "H_zeta(339/400) plus the retained redesigned-comparison physical/global framework",
+    "output": "Lambda <= 0.099987535868 < 0.1",
+    "initial_halfwidth": {
+      "exact": "139/200",
+      "decimal_lower": "0.6950000000000000000000000000000000000000",
+      "decimal_upper": "0.6950000000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "initial_true_square": {
+      "exact": "19321/40000",
+      "decimal_lower": "0.4830250000000000000000000000000000000000",
+      "decimal_upper": "0.4830250000000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "strict_initial_square": {
+      "exact": "483025000001/1000000000000",
+      "decimal_lower": "0.4830250000010000000000000000000000000000",
+      "decimal_upper": "0.4830250000010000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "terminal_time": {
+      "exact": "12793/128000",
+      "decimal_lower": "0.0999453125000000000000000000000000000000",
+      "decimal_upper": "0.0999453125000000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "terminal_square": {
+      "exact": "3345279816384862204004609/39614081257132168796771975168",
+      "decimal_lower": "0.0000844467348534701618680961507060506794",
+      "decimal_upper": "0.0000844467348534701618680961507060506795",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "cleanup_cost": {
+      "exact": "3345279816384862204004609/79228162514264337593543950336",
+      "decimal_lower": "0.0000422233674267350809340480753530253397",
+      "decimal_upper": "0.0000422233674267350809340480753530253398",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "exact_endpoint": {
+      "exact": "990228592638164973824531588477/9903520314283042199192993792000",
+      "decimal_lower": "0.099987535867426735080934048075353025339725826422591068755318",
+      "decimal_upper": "0.099987535867426735080934048075353025339725826422591068755319",
+      "decimal_places": 60,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "headline_upper_bound": {
+      "exact": "24996883967/250000000000",
+      "decimal_lower": "0.0999875358680000000000000000000000000000",
+      "decimal_upper": "0.0999875358680000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "headline_minus_exact_endpoint": {
+      "exact": "11088556194209919833791663/19342813113834066795298816000000000000",
+      "decimal_lower": "0.000000000000573264919065951924646974660274173577408931244681",
+      "decimal_upper": "0.000000000000573264919065951924646974660274173577408931244682",
+      "decimal_places": 60,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "one_tenth_minus_headline": {
+      "exact": "3116033/250000000000",
+      "decimal_lower": "0.0000124641320000000000000000000000000000",
+      "decimal_upper": "0.0000124641320000000000000000000000000000",
+      "decimal_places": 40,
+      "decimal_bounds_are_exact_rational_enclosures": true
+    },
+    "stated_probe_rows": 61,
+    "stated_used_probe_rows": 60,
+    "stated_comparison_arcs": 12793,
+    "source_location": "retained_inputs/REVISED_PROBE_CONDITIONAL_THEOREM.md",
+    "source_sections": [
+      "Section 1: Precise implication and its scope",
+      "Sections 2-4: complete source domain, finite head, charges and whole-strip geometry",
+      "Section 5: Directed comparison and startup, equations (14)-(17)"
+    ],
+    "retained_assumptions": [
+      "Ordinary H_zeta(339/400) gives the initial heat strip through the stated H_0 normalization",
+      "Complete physical source identification, both native branches/cutoffs/activations, and error licences",
+      "Licensed probe heights, translations, full time cells and exterior coordinate domain",
+      "Complete signed kernel inequality, whole-other-zero strip, and full own-pair response",
+      "Finite-height confinement and source wall, with the correct thermal and height ranges",
+      "Paired zero motion, positive-time real-tail confinement, global simple/multiple first-contact argument",
+      "Strict positive-time startup and correctly oriented time-row joins/upward endpoint rounding",
+      "Directed source/geometry/comparison certificates retained as historical inputs",
+      "Ordinary de Bruijn strip contraction for the complete q_e/2 cleanup cost"
+    ],
+    "exact_final_assembly_recomputed": true,
+    "prior_interval_enclosures_recomputed": false,
+    "prior_geometry_certificates_replayed": false,
+    "prior_12793_arcs_replayed": false,
+    "historical_physical_or_literature_proofs_reproved": false
+  },
+  "scope": {
+    "proves_new_large_label_source_bound": false,
+    "proves_new_zero_free_half_plane": false,
+    "proves_unconditional_lambda_below_one_tenth": false,
+    "recomputes_exact_exponent_and_endpoint_accounting": true,
+    "verifies_source_text_identity_for_prior_converter": true,
+    "analytic_results_are_not_certified_by_arithmetic_checks": true
+  },
+  "sources": [
+    {
+      "path": "retained_inputs/REVISED_PROBE_CONDITIONAL_THEOREM.md",
+      "bytes": 14932,
+      "sha256": "d6f1f9008d70b2f6372604dbd677080f0129eccff457d59c88259627c99bb5a4",
+      "role": "Retained original conditional heat converter",
+      "modified_by_this_program": false
+    },
+    {
+      "path": "continuation_accounting.py",
+      "bytes": 20174,
+      "sha256": "4d25440d930a0b3824b60cd2aa27eba56934915949be55074fbfe254e710690c",
+      "role": "This exact accounting program",
+      "modified_by_this_program": false
+    },
+    {
+      "path": "retained_inputs/Attack_27_32_20261103.tex",
+      "bytes": 33846,
+      "sha256": "738bfbe42d649f903f9e1758a13dcee086e14126aaa6e8719ae9a4f3e61f5947",
+      "role": "Optional source binding of scalar sign and positive multiplier",
+      "modified_by_this_program": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS_RENDERED_DOCUMENT_REVIEW",
+  "pages": 16,
+  "pdf_sha256": "d1e8dc22efa2f50947f784d6b7323ac4f36f7d59f5753b2fd8eee5dd71739914",
+  "tex_sha256": "b8b6e5f12efe3903ff71f1309d44c098be81cbe6036018a853352c9d33bfcb84",
+  "all_pages_rendered": true,
+  "all_pages_visually_inspected": true,
+  "final_front_pages_inspected_after_cover_revision": true,
+  "body_page_renders_unchanged_after_cover_revision": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "overfull_boxes": 0,
+  "unresolved_reference_warnings": 0,
+  "mathematical_review": "Sections1-6 and Sections7-10 independently reviewed; component contour proof and four notation/quantifier clarifications incorporated."
+}

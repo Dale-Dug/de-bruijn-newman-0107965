@@ -1,0 +1,14 @@
+{
+  "status": "PASS_FRESH_ISOLATED_FINITE_CONSUMERS",
+  "executed_at_utc": "2026-11-07T21:52:14.279048+00:00",
+  "python": "3.12.14",
+  "algebra_status": "PASS_EXACT_AGGREGATE_IDENTITY_AND_CANCELLATION",
+  "accounting_status": "PASS_EXACT_ACCOUNTING_ONLY",
+  "accounting_checks": 57,
+  "annular_ideals_per_inverse": 319,
+  "nonsquarefree_annular_ideals": 43,
+  "source_files_copied_unchanged": true,
+  "originals_modified": false,
+  "historical_producers_rerun": false,
+  "analytic_open_bound_proved": false
+}
