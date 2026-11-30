@@ -1,12 +1,14 @@
 # A computer-assisted bound: Λ ≤ 0.107964910079
 
-**Dale James Raymond · Research preprint · Version 1.0 · 29 October 2026**  
-**Published paper and complete evidence:** [Zenodo record 23752103](https://zenodo.org/records/23752103)  
-**Version-specific DOI:** [10.5281/zenodo.23752103](https://doi.org/10.5281/zenodo.23752103)
+**Dale James Raymond · Research preprint**  
+**Latest manuscript:** [Version 1.1, 30 November 2026](https://doi.org/10.5281/zenodo.24680236) · [Always-latest Zenodo link](https://doi.org/10.5281/zenodo.23752102)  
+**Original manuscript and frozen replay package:** [Version 1.0, 29 October 2026](https://doi.org/10.5281/zenodo.23752103)
+
+Version 1.1 gives the proof of Proposition 3.2 in the main text and corrects the accompanying notes. The bound and numerical certificate are unchanged. The v1.1 record includes a fresh 15-stage replay receipt; the archival files and citation in this repository still identify v1.0.
 
 ## The bound and proof package
 
-The 63-page manuscript presents a computer-assisted proof of the unconditional bound, in the Polymath normalisation,
+The manuscript presents a computer-assisted proof of the unconditional bound, in the Polymath normalisation,
 
 ```text
 Λ ≤ 427693072077942473661578098491 /
@@ -31,7 +33,7 @@ Dale James Raymond · [ORCID 0009-0001-1682-8529](https://orcid.org/0009-0001-16
 
 GitHub companions: [0.149396](https://github.com/Dale-Dug/de-bruijn-newman-0149396) · [0.116398](https://github.com/Dale-Dug/de-bruijn-newman-0116398) · [0.107964910079](https://github.com/Dale-Dug/de-bruijn-newman-0107965). The shorter repository and file names record the upward six-decimal ceiling `0.107965`.
 
-## Read the publication
+## Read the original v1.0 deposit
 
 1. [Main paper](deposit/Unconditional_0107965.pdf) and [editable LaTeX](deposit/Unconditional_0107965.tex)
 2. [Matched-source supplement](deposit/Matched_Source_Supplement.pdf)
@@ -39,7 +41,7 @@ GitHub companions: [0.149396](https://github.com/Dale-Dug/de-bruijn-newman-01493
 4. [Complete manuscript sources](deposit/Manuscript_Sources.zip)
 5. [Further Consequences](deposit/Further_Consequences.pdf), a separate note
 
-The two historical papers are [Prior Analytic Foundations](deposit/Prior_Analytic_Foundations.pdf) and [Prior Correlated Translated Probes](deposit/Prior_Correlated_Translated_Probes.pdf). Their original bytes and notices are preserved; the current main manuscript and matched-source supplement state the argument for this edition.
+The two historical papers are [Prior Analytic Foundations](deposit/Prior_Analytic_Foundations.pdf) and [Prior Correlated Translated Probes](deposit/Prior_Correlated_Translated_Probes.pdf). Their original bytes and notices are preserved; the archived v1.0 manuscript and matched-source supplement state the argument for that edition.
 
 ## Preserved archival files and citation
 
