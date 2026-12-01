@@ -1,5 +1,13 @@
 # Independent review and reproducibility reports
 
+## Start here: mathematical review of v1.1
+
+Use the [v1.1 manuscript (30 November 2026)](https://doi.org/10.5281/zenodo.24680236) for mathematical review. Start with [Proposition 3.2 and its proof](https://hexagonmath.org/pdf/2611.00460v2#page=18), then check how it gives the [wall estimate (26)](https://hexagonmath.org/pdf/2611.00460v2#page=9). This is the step that connects the finite comparison to the actual heat flow.
+
+[Jude Gomila’s zeta-explorer report](https://github.com/judegomila/zeta-explorer/blob/main/research-checkpoints/rh-push-2026-11-16/fleet-lanes/verify-0107965/VERIFICATION_REPORT.md) independently checked the finite computation in v1.0 and identified this proof as a priority for review. It does not verify the revised argument. The bound and numerical certificate are unchanged in v1.1.
+
+The archival instructions below are for replaying the frozen v1.0 package. Cite the version you actually reviewed or replayed.
+
 ## Mathematical and computational scope
 
 The [Version 1.0 publication](https://zenodo.org/records/23752103) presents the computer-assisted bound **Λ ≤ 427693072077942473661578098491/3961408125713216879677197516800 < 0.107964910079**. Its initial strip uses OpenAI's ordinary-zeta nonvanishing theorem for Re(s) > 7/8, with the cited Lean source pinned to `fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb`.
