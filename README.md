@@ -1,5 +1,7 @@
 # A computer-assisted bound: Λ ≤ 0.107964910079
 
+> **Historical method archive.** Following [Alpöge’s Lean-verified Riemann Hypothesis proof](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), the classical constant is Λ = 0 (using the known lower bound Λ ≥ 0). This positive bound is retained for its translated-probe method and reproducibility materials, not as the current best bound. See [catalogue C21a](https://teorth.github.io/optimizationproblems/constants/21a.html).
+
 **Dale James Raymond · Research preprint**  
 **Latest manuscript:** [Version 1.1, 30 November 2026](https://doi.org/10.5281/zenodo.24680236) · [Always-latest Zenodo link](https://doi.org/10.5281/zenodo.23752102)  
 **Original manuscript and frozen replay package:** [Version 1.0, 29 October 2026](https://doi.org/10.5281/zenodo.23752103)
